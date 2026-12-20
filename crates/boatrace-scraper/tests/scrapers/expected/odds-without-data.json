@@ -1,0 +1,439 @@
+{
+    "scraper": "odds",
+    "date": "2026-08-01",
+    "stadium_number": 22,
+    "race_number": 1,
+    "fixtures": [
+        "stadium.html",
+        "stadium.html",
+        "stadium.html",
+        "stadium.html",
+        "stadium.html"
+    ],
+    "expected": {
+        "date": "2026-08-01",
+        "stadium_number": 22,
+        "race_number": 1,
+        "trifecta": {
+            "1": {
+                "2": {
+                    "3": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "3": {
+                    "2": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "4": {
+                    "2": null,
+                    "3": null,
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "2": null,
+                    "3": null,
+                    "4": null,
+                    "6": null
+                },
+                "6": {
+                    "2": null,
+                    "3": null,
+                    "4": null,
+                    "5": null
+                }
+            },
+            "2": {
+                "1": {
+                    "3": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "3": {
+                    "1": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "4": {
+                    "1": null,
+                    "3": null,
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "1": null,
+                    "3": null,
+                    "4": null,
+                    "6": null
+                },
+                "6": {
+                    "1": null,
+                    "3": null,
+                    "4": null,
+                    "5": null
+                }
+            },
+            "3": {
+                "1": {
+                    "2": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "2": {
+                    "1": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "4": {
+                    "1": null,
+                    "2": null,
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "1": null,
+                    "2": null,
+                    "4": null,
+                    "6": null
+                },
+                "6": {
+                    "1": null,
+                    "2": null,
+                    "4": null,
+                    "5": null
+                }
+            },
+            "4": {
+                "1": {
+                    "2": null,
+                    "3": null,
+                    "5": null,
+                    "6": null
+                },
+                "2": {
+                    "1": null,
+                    "3": null,
+                    "5": null,
+                    "6": null
+                },
+                "3": {
+                    "1": null,
+                    "2": null,
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "1": null,
+                    "2": null,
+                    "3": null,
+                    "6": null
+                },
+                "6": {
+                    "1": null,
+                    "2": null,
+                    "3": null,
+                    "5": null
+                }
+            },
+            "5": {
+                "1": {
+                    "2": null,
+                    "3": null,
+                    "4": null,
+                    "6": null
+                },
+                "2": {
+                    "1": null,
+                    "3": null,
+                    "4": null,
+                    "6": null
+                },
+                "3": {
+                    "1": null,
+                    "2": null,
+                    "4": null,
+                    "6": null
+                },
+                "4": {
+                    "1": null,
+                    "2": null,
+                    "3": null,
+                    "6": null
+                },
+                "6": {
+                    "1": null,
+                    "2": null,
+                    "3": null,
+                    "4": null
+                }
+            },
+            "6": {
+                "1": {
+                    "2": null,
+                    "3": null,
+                    "4": null,
+                    "5": null
+                },
+                "2": {
+                    "1": null,
+                    "3": null,
+                    "4": null,
+                    "5": null
+                },
+                "3": {
+                    "1": null,
+                    "2": null,
+                    "4": null,
+                    "5": null
+                },
+                "4": {
+                    "1": null,
+                    "2": null,
+                    "3": null,
+                    "5": null
+                },
+                "5": {
+                    "1": null,
+                    "2": null,
+                    "3": null,
+                    "4": null
+                }
+            }
+        },
+        "trio": {
+            "1": {
+                "2": {
+                    "3": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "3": {
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "4": {
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "6": null
+                }
+            },
+            "2": {
+                "3": {
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "4": {
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "6": null
+                }
+            },
+            "3": {
+                "4": {
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "6": null
+                }
+            },
+            "4": {
+                "5": {
+                    "6": null
+                }
+            }
+        },
+        "exacta": {
+            "1": {
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "2": {
+                "1": null,
+                "3": null,
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "3": {
+                "1": null,
+                "2": null,
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "4": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "5": null,
+                "6": null
+            },
+            "5": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "6": null
+            },
+            "6": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+            }
+        },
+        "quinella": {
+            "1": {
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "2": {
+                "3": null,
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "3": {
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "4": {
+                "5": null,
+                "6": null
+            },
+            "5": {
+                "6": null
+            }
+        },
+        "quinella_place": {
+            "1": {
+                "2": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                },
+                "3": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                },
+                "4": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                },
+                "5": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                },
+                "6": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                }
+            },
+            "2": {
+                "3": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                },
+                "4": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                },
+                "5": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                },
+                "6": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                }
+            },
+            "3": {
+                "4": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                },
+                "5": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                },
+                "6": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                }
+            },
+            "4": {
+                "5": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                },
+                "6": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                }
+            },
+            "5": {
+                "6": {
+                    "lower_limit": null,
+                    "upper_limit": null
+                }
+            }
+        },
+        "win": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null,
+            "6": null
+        },
+        "place": {
+            "1": {
+                "lower_limit": null,
+                "upper_limit": null
+            },
+            "2": {
+                "lower_limit": null,
+                "upper_limit": null
+            },
+            "3": {
+                "lower_limit": null,
+                "upper_limit": null
+            },
+            "4": {
+                "lower_limit": null,
+                "upper_limit": null
+            },
+            "5": {
+                "lower_limit": null,
+                "upper_limit": null
+            },
+            "6": {
+                "lower_limit": null,
+                "upper_limit": null
+            }
+        }
+    }
+}

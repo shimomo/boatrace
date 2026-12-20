@@ -1,0 +1,63 @@
+name: Release-plz
+
+on:
+  push:
+    branches:
+      - main
+
+# action はコミットの SHA で固定する（タグは付け替えられるので）。版のコメントを見て Dependabot が上げる。
+# dtolnay/rust-toolchain には版のタグが無いので、Dependabot は上げない。ときどき手で master の SHA に上げる。
+
+jobs:
+  # まだ公開していない版を crates.io へ出し、タグと GitHub のリリースを作る
+  release-plz-release:
+    name: Release-plz release
+    if: ${{ github.repository_owner == 'shimomo' }}
+    runs-on: ubuntu-latest
+    # crates.io の trusted publishing は、この環境からの公開だけを受けるように設定する
+    environment: release
+    permissions:
+      contents: write
+      pull-requests: read
+      # crates.io の trusted publishing で公開する（CARGO_REGISTRY_TOKEN は置かない）
+      id-token: write
+    steps:
+      - &checkout
+        name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - &install-rust
+        name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master (2026-12-19)
+        with:
+          toolchain: stable
+      - name: Run release-plz
+        uses: release-plz/action@9e6a522cd311cdbedafbbb111a9aa82d2f97f90b # v0.5.149
+        with:
+          command: release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # 次の版と CHANGELOG を書いた、リリースの PR を作る
+  release-plz-pr:
+    name: Release-plz PR
+    if: ${{ github.repository_owner == 'shimomo' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    # 公開の方には付けない（待っている公開が取り消されると、その版が出ないままになる）
+    concurrency:
+      group: release-plz-${{ github.ref }}
+      cancel-in-progress: false
+    steps:
+      - *checkout
+      - *install-rust
+      - name: Run release-plz
+        uses: release-plz/action@9e6a522cd311cdbedafbbb111a9aa82d2f97f90b # v0.5.149
+        with:
+          command: release-pr
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

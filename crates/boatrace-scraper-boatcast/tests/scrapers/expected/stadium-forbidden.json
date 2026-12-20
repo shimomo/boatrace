@@ -1,0 +1,18 @@
+{
+    "scraper": "stadium",
+    "date": "2026-08-01",
+    "stadium_number": null,
+    "race_number": null,
+    "on_sale_only": false,
+    "responses": [
+        {
+            "fixture": null,
+            "status": 403,
+            "headers": {}
+        }
+    ],
+    "requests": [
+        "https://race.boatcast.jp/api_txt/getHoldingList2_20260801.json"
+    ],
+    "expected": []
+}

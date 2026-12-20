@@ -1,0 +1,468 @@
+{
+    "scraper": "vote",
+    "date": "2026-08-01",
+    "stadium_number": 22,
+    "race_number": 1,
+    "on_sale_only": false,
+    "responses": [
+        {
+            "fixture": null,
+            "status": 403,
+            "headers": {}
+        },
+        {
+            "fixture": null,
+            "status": 403,
+            "headers": {}
+        },
+        {
+            "fixture": null,
+            "status": 403,
+            "headers": {}
+        },
+        {
+            "fixture": null,
+            "status": 403,
+            "headers": {}
+        },
+        {
+            "fixture": null,
+            "status": 403,
+            "headers": {}
+        },
+        {
+            "fixture": null,
+            "status": 403,
+            "headers": {}
+        }
+    ],
+    "requests": [
+        "https://race.boatcast.jp/txt/22/bc_kakutei_hyousu1_20260801_22_01.txt",
+        "https://race.boatcast.jp/txt/22/bc_api_hyousu1_20260801_22_01.txt",
+        "https://race.boatcast.jp/txt/22/bc_kakutei_hyousu2_20260801_22_01.txt",
+        "https://race.boatcast.jp/txt/22/bc_api_hyousu2_20260801_22_01.txt",
+        "https://race.boatcast.jp/txt/22/bc_kakutei_hyousu3_20260801_22_01.txt",
+        "https://race.boatcast.jp/txt/22/bc_api_hyousu3_20260801_22_01.txt"
+    ],
+    "expected": {
+        "date": "2026-08-01",
+        "stadium_number": 22,
+        "race_number": 1,
+        "is_fixed": false,
+        "sources": {
+            "1": {
+                "is_fixed": false,
+                "etag": null,
+                "last_modified": null,
+                "reason": 1
+            },
+            "2": {
+                "is_fixed": false,
+                "etag": null,
+                "last_modified": null,
+                "reason": 1
+            },
+            "3": {
+                "is_fixed": false,
+                "etag": null,
+                "last_modified": null,
+                "reason": 1
+            }
+        },
+        "trifecta": {
+            "1": {
+                "2": {
+                    "3": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "3": {
+                    "2": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "4": {
+                    "2": null,
+                    "3": null,
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "2": null,
+                    "3": null,
+                    "4": null,
+                    "6": null
+                },
+                "6": {
+                    "2": null,
+                    "3": null,
+                    "4": null,
+                    "5": null
+                }
+            },
+            "2": {
+                "1": {
+                    "3": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "3": {
+                    "1": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "4": {
+                    "1": null,
+                    "3": null,
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "1": null,
+                    "3": null,
+                    "4": null,
+                    "6": null
+                },
+                "6": {
+                    "1": null,
+                    "3": null,
+                    "4": null,
+                    "5": null
+                }
+            },
+            "3": {
+                "1": {
+                    "2": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "2": {
+                    "1": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "4": {
+                    "1": null,
+                    "2": null,
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "1": null,
+                    "2": null,
+                    "4": null,
+                    "6": null
+                },
+                "6": {
+                    "1": null,
+                    "2": null,
+                    "4": null,
+                    "5": null
+                }
+            },
+            "4": {
+                "1": {
+                    "2": null,
+                    "3": null,
+                    "5": null,
+                    "6": null
+                },
+                "2": {
+                    "1": null,
+                    "3": null,
+                    "5": null,
+                    "6": null
+                },
+                "3": {
+                    "1": null,
+                    "2": null,
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "1": null,
+                    "2": null,
+                    "3": null,
+                    "6": null
+                },
+                "6": {
+                    "1": null,
+                    "2": null,
+                    "3": null,
+                    "5": null
+                }
+            },
+            "5": {
+                "1": {
+                    "2": null,
+                    "3": null,
+                    "4": null,
+                    "6": null
+                },
+                "2": {
+                    "1": null,
+                    "3": null,
+                    "4": null,
+                    "6": null
+                },
+                "3": {
+                    "1": null,
+                    "2": null,
+                    "4": null,
+                    "6": null
+                },
+                "4": {
+                    "1": null,
+                    "2": null,
+                    "3": null,
+                    "6": null
+                },
+                "6": {
+                    "1": null,
+                    "2": null,
+                    "3": null,
+                    "4": null
+                }
+            },
+            "6": {
+                "1": {
+                    "2": null,
+                    "3": null,
+                    "4": null,
+                    "5": null
+                },
+                "2": {
+                    "1": null,
+                    "3": null,
+                    "4": null,
+                    "5": null
+                },
+                "3": {
+                    "1": null,
+                    "2": null,
+                    "4": null,
+                    "5": null
+                },
+                "4": {
+                    "1": null,
+                    "2": null,
+                    "3": null,
+                    "5": null
+                },
+                "5": {
+                    "1": null,
+                    "2": null,
+                    "3": null,
+                    "4": null
+                }
+            }
+        },
+        "trio": {
+            "1": {
+                "2": {
+                    "3": null,
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "3": {
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "4": {
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "6": null
+                }
+            },
+            "2": {
+                "3": {
+                    "4": null,
+                    "5": null,
+                    "6": null
+                },
+                "4": {
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "6": null
+                }
+            },
+            "3": {
+                "4": {
+                    "5": null,
+                    "6": null
+                },
+                "5": {
+                    "6": null
+                }
+            },
+            "4": {
+                "5": {
+                    "6": null
+                }
+            }
+        },
+        "exacta": {
+            "1": {
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "2": {
+                "1": null,
+                "3": null,
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "3": {
+                "1": null,
+                "2": null,
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "4": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "5": null,
+                "6": null
+            },
+            "5": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "6": null
+            },
+            "6": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+            }
+        },
+        "quinella": {
+            "1": {
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "2": {
+                "3": null,
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "3": {
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "4": {
+                "5": null,
+                "6": null
+            },
+            "5": {
+                "6": null
+            }
+        },
+        "quinella_place": {
+            "1": {
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "2": {
+                "3": null,
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "3": {
+                "4": null,
+                "5": null,
+                "6": null
+            },
+            "4": {
+                "5": null,
+                "6": null
+            },
+            "5": {
+                "6": null
+            }
+        },
+        "win": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null,
+            "6": null
+        },
+        "place": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null,
+            "6": null
+        },
+        "totals": {
+            "trifecta": {
+                "total": null,
+                "refunded": null,
+                "effective": null
+            },
+            "trio": {
+                "total": null,
+                "refunded": null,
+                "effective": null
+            },
+            "exacta": {
+                "total": null,
+                "refunded": null,
+                "effective": null
+            },
+            "quinella": {
+                "total": null,
+                "refunded": null,
+                "effective": null
+            },
+            "quinella_place": {
+                "total": null,
+                "refunded": null,
+                "effective": null
+            },
+            "win": {
+                "total": null,
+                "refunded": null,
+                "effective": null
+            },
+            "place": {
+                "total": null,
+                "refunded": null,
+                "effective": null
+            }
+        }
+    }
+}

@@ -1,0 +1,28 @@
+[package]
+name = "boatrace-scraper-boatcast"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "競艇（ボートレース）のボートキャスト（race.boatcast.jp）から、開催一覧・オリジナル展示・発売票数・オッズを取得する"
+readme = "README.md"
+keywords = ["boatrace", "kyotei", "scraper", "boatcast"]
+categories = ["web-programming", "parser-implementations"]
+# テスト（サイトのページの写しや PHP 版の期待出力）は crates.io には出さない
+exclude = ["tests/"]
+
+[lints]
+workspace = true
+
+[dependencies]
+boatrace-http.workspace = true
+boatrace-text.workspace = true
+boatrace-types.workspace = true
+http = "1.6.0"
+jiff = { version = "1.1.1", default-features = false, features = ["std"] }
+serde_json = "1.0.157"
+
+[dev-dependencies]
+bytes = "1.12.2"
+tokio = { version = "1.54.2", features = ["macros", "rt"] }

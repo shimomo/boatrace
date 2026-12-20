@@ -1,0 +1,72 @@
+{
+    "scraper": "time",
+    "date": "2026-08-05",
+    "stadium_number": 21,
+    "race_number": 1,
+    "on_sale_only": false,
+    "responses": [
+        {
+            "fixture": "oriten-ashiya.txt",
+            "status": 200,
+            "headers": {}
+        }
+    ],
+    "requests": [
+        "https://race.boatcast.jp/txt/21/bc_oriten_20260805_21_01.txt"
+    ],
+    "expected": {
+        "date": "2026-08-05",
+        "stadium_number": 21,
+        "race_number": 1,
+        "racers": {
+            "1": {
+                "entry_number": 1,
+                "name": "井上 恵一",
+                "lap_time": 36.88,
+                "half_lap_time": null,
+                "turn_time": 7.73,
+                "straight_time": 7.78
+            },
+            "2": {
+                "entry_number": 2,
+                "name": "田中 孝明",
+                "lap_time": 37.1,
+                "half_lap_time": null,
+                "turn_time": 7.98,
+                "straight_time": 7.73
+            },
+            "3": {
+                "entry_number": 3,
+                "name": "菅沼 佳昭",
+                "lap_time": 37.67,
+                "half_lap_time": null,
+                "turn_time": 7.97,
+                "straight_time": 7.67
+            },
+            "4": {
+                "entry_number": 4,
+                "name": "河上 年昭",
+                "lap_time": 37.56,
+                "half_lap_time": null,
+                "turn_time": 7.92,
+                "straight_time": 7.77
+            },
+            "5": {
+                "entry_number": 5,
+                "name": "山口 隼人",
+                "lap_time": 37.48,
+                "half_lap_time": null,
+                "turn_time": 8.14,
+                "straight_time": 7.74
+            },
+            "6": {
+                "entry_number": 6,
+                "name": "小林 孝彰",
+                "lap_time": 36.73,
+                "half_lap_time": null,
+                "turn_time": 7.78,
+                "straight_time": 7.71
+            }
+        }
+    }
+}

@@ -1,0 +1,20 @@
+[package]
+name = "boatrace-text"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "競艇（ボートレース）のサイトの文字列を、PHP の関数と同じ規則で変換する（全角・半角、数の読み方）"
+readme = "README.md"
+keywords = ["boatrace", "kyotei"]
+categories = ["text-processing"]
+# テスト（サイトのページの写しや PHP 版の期待出力）は crates.io には出さない
+exclude = ["tests/"]
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+flate2 = "1.1.11"
+serde_json = "1.0.157"

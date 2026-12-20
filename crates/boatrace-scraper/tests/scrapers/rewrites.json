@@ -1,0 +1,381 @@
+{
+    "preview-start-boat-listed-twice": {
+        "description": "スタート展示の表に同じ艇が2回出てくる（2コースの艇番を1にする）。最初の行を残す",
+        "base": "preview",
+        "rewrites": {
+            "preview.html": [
+                {
+                    "from": "is-type2\">2</span>",
+                    "to": "is-type2\">1</span>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "preview-start-unknown-boat": {
+        "description": "スタート展示の表に知らない艇番がある（3コースの艇番を7にする）。その行は飛ばす",
+        "base": "preview",
+        "rewrites": {
+            "preview.html": [
+                {
+                    "from": "is-type3\">3</span>",
+                    "to": "is-type3\">7</span>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "preview-start-without-boat": {
+        "description": "スタート展示の表で艇番が空（4コース）。そのコースの艇として読む",
+        "base": "preview",
+        "rewrites": {
+            "preview.html": [
+                {
+                    "from": "is-type4\">4</span>",
+                    "to": "is-type4\"></span>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "preview-cells-without-number": {
+        "description": "値の無いセル（`-` や単位だけ）。フィクスチャに無いので、数のセルを書き換えて作る",
+        "base": "preview",
+        "rewrites": {
+            "preview.html": [
+                {
+                    "from": ">33.0℃<",
+                    "to": ">℃<",
+                    "count": 1
+                },
+                {
+                    "from": ">3m<",
+                    "to": ">m<",
+                    "count": 1
+                },
+                {
+                    "from": ">3cm<",
+                    "to": ">cm<",
+                    "count": 1
+                },
+                {
+                    "from": ">29.0℃<",
+                    "to": ">℃<",
+                    "count": 1
+                },
+                {
+                    "from": ">56.4kg<",
+                    "to": ">-<",
+                    "count": 1
+                },
+                {
+                    "from": ">6.99<",
+                    "to": ">-<",
+                    "count": 1
+                },
+                {
+                    "from": ">0.5<",
+                    "to": ">-<",
+                    "count": 1
+                },
+                {
+                    "from": "<td rowspan=\"2\">0.0</td>",
+                    "to": "<td rowspan=\"2\">-</td>",
+                    "count": 6
+                }
+            ]
+        }
+    },
+    "preview-as-of-single-digit-hour": {
+        "description": "計測の時点の時が1桁（`9:05現在`）",
+        "base": "preview",
+        "rewrites": {
+            "preview.html": [
+                {
+                    "from": "18:08現在",
+                    "to": "9:05現在",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "preview-shifted": {
+        "description": "セクションのずれ。フィクスチャに無いので、見出しの前に `ul/li` を持つ `div` を1つ挟んで作る",
+        "base": "preview-exchange",
+        "rewrites": {
+            "preview-exchange.html": [
+                {
+                    "from": "<div class=\"title16__add2020\">",
+                    "to": "<div class=\"tab4\"><ul><li>お知らせ</li></ul></div><div class=\"title16__add2020\">",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "program-first-day": {
+        "description": "初日のページ。フィクスチャに無いので、初日のタブをこのページの日にする",
+        "base": "program",
+        "rewrites": {
+            "program.html": [
+                {
+                    "from": "<li><a class=\"tab2_inner\" href=\"/owpc/pc/race/racelist?rno=12&amp;jcd=22&amp;hd=20260729\">7月29日<span>初日</span></a></li>",
+                    "to": "<li class=\"is-active2\"><span class=\"tab2_inner\">7月29日<span>初日</span></span></li>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "program-last-day-without-numbered-tab": {
+        "description": "最終日より前の日のタブに数が無い（2〜5日目を中止にする）。何日目か分からない",
+        "base": "program-course-fixed-stabilizer",
+        "rewrites": {
+            "program-course-fixed-stabilizer.html": [
+                {
+                    "from": "<span>２日目</span></a>",
+                    "to": "<span>中止</span></a>",
+                    "count": 1
+                },
+                {
+                    "from": "<span>３日目</span></a>",
+                    "to": "<span>中止</span></a>",
+                    "count": 1
+                },
+                {
+                    "from": "<span>４日目</span></a>",
+                    "to": "<span>中止</span></a>",
+                    "count": 1
+                },
+                {
+                    "from": "<span>５日目</span></a>",
+                    "to": "<span>中止</span></a>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "program-boat-listed-twice": {
+        "description": "同じ艇が2回出てくる（2枠の艇番を1にする）。最初の行を残す",
+        "base": "program",
+        "rewrites": {
+            "program.html": [
+                {
+                    "from": "is-boatColor2 is-fs14\" rowspan=\"4\">２</td>",
+                    "to": "is-boatColor2 is-fs14\" rowspan=\"4\">1</td>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "program-unknown-boat": {
+        "description": "知らない艇番（3枠の艇番を7にする）。その行は飛ばす",
+        "base": "program",
+        "rewrites": {
+            "program.html": [
+                {
+                    "from": "is-boatColor3 is-fs14\" rowspan=\"4\">３</td>",
+                    "to": "is-boatColor3 is-fs14\" rowspan=\"4\">7</td>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "program-row-without-boat": {
+        "description": "艇番が空（4枠）。その枠の艇として読む",
+        "base": "program",
+        "rewrites": {
+            "program.html": [
+                {
+                    "from": "is-boatColor4 is-fs14\" rowspan=\"4\">４</td>",
+                    "to": "is-boatColor4 is-fs14\" rowspan=\"4\"></td>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "program-cells-without-number": {
+        "description": "値の無いセル（`-`）。フィクスチャに無いので、数のセルを書き換えて作る",
+        "base": "program",
+        "rewrites": {
+            "program.html": [
+                {
+                    "from": "<br />47歳/52.0kg",
+                    "to": "<br />57歳/-",
+                    "count": 1
+                },
+                {
+                    "from": "<br />0.16",
+                    "to": "<br />-",
+                    "count": 3
+                }
+            ]
+        }
+    },
+    "program-shifted": {
+        "description": "セクションのずれ。フィクスチャに無いので、見出しの前に `ul/li` を持つ `div` を1つ挟んで作る",
+        "base": "program-course-fixed-stabilizer",
+        "rewrites": {
+            "program-course-fixed-stabilizer.html": [
+                {
+                    "from": "<div class=\"title16__add2020\">",
+                    "to": "<div class=\"tab4\"><ul><li>お知らせ</li></ul></div><div class=\"title16__add2020\">",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "odds-full-width": {
+        "description": "全角や空白入りのセル。公式のオッズは半角なので、1号艇のセルを書き換えて作る",
+        "base": "odds",
+        "rewrites": {
+            "oddstf.html": [
+                {
+                    "from": "<td class=\"oddsPoint \">1.1</td>",
+                    "to": "<td class=\"oddsPoint \">　１.１ </td>",
+                    "count": 1
+                },
+                {
+                    "from": "<td class=\"oddsPoint \">1.0-1.0</td>",
+                    "to": "<td class=\"oddsPoint \">１.０－１.０</td>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "odds-shifted": {
+        "description": "セクションのずれ。フィクスチャに無いので、5ページとも見出しの前に `ul/li` を持つ `div` を1つ挟んで作る",
+        "base": "odds",
+        "rewrites": {
+            "odds3t.html": [
+                {
+                    "from": "<div class=\"title16__add2020\">",
+                    "to": "<div class=\"tab4\"><ul><li>お知らせ</li></ul></div><div class=\"title16__add2020\">",
+                    "count": 1
+                }
+            ],
+            "odds3f.html": [
+                {
+                    "from": "<div class=\"title16__add2020\">",
+                    "to": "<div class=\"tab4\"><ul><li>お知らせ</li></ul></div><div class=\"title16__add2020\">",
+                    "count": 1
+                }
+            ],
+            "odds2tf.html": [
+                {
+                    "from": "<div class=\"title16__add2020\">",
+                    "to": "<div class=\"tab4\"><ul><li>お知らせ</li></ul></div><div class=\"title16__add2020\">",
+                    "count": 1
+                }
+            ],
+            "oddsk.html": [
+                {
+                    "from": "<div class=\"title16__add2020\">",
+                    "to": "<div class=\"tab4\"><ul><li>お知らせ</li></ul></div><div class=\"title16__add2020\">",
+                    "count": 1
+                }
+            ],
+            "oddstf.html": [
+                {
+                    "from": "<div class=\"title16__add2020\">",
+                    "to": "<div class=\"tab4\"><ul><li>お知らせ</li></ul></div><div class=\"title16__add2020\">",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "result-first-place-not-a-place": {
+        "description": "着順の表が無く、払戻の表だけが出ている間。着順の表の1行目の着順を、着順として読めない文言にして作る",
+        "base": "result",
+        "rewrites": {
+            "result.html": [
+                {
+                    "from": "<td class=\"is-fs14\">１</td>",
+                    "to": "<td class=\"is-fs14\">3連単</td>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "result-start-without-boat": {
+        "description": "スタート情報の表で艇番が空（4コース）。そのコースの艇として読む",
+        "base": "result",
+        "rewrites": {
+            "result.html": [
+                {
+                    "from": "table1_boatImage1Number is-type4\">4</span>",
+                    "to": "table1_boatImage1Number is-type4\"></span>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "result-boat-listed-twice": {
+        "description": "どちらの表にも同じ艇が2回出てくる（2の艇番を1にする）。表ごとに最初の行を残す",
+        "base": "result",
+        "rewrites": {
+            "result.html": [
+                {
+                    "from": "table1_boatImage1Number is-type2\">2</span>",
+                    "to": "table1_boatImage1Number is-type2\">1</span>",
+                    "count": 1
+                },
+                {
+                    "from": "is-boatColor2\">2</td>",
+                    "to": "is-boatColor2\">1</td>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "result-place-row-without-boat": {
+        "description": "着順の表で艇番が空（3行目）。その行の艇として読む",
+        "base": "result",
+        "rewrites": {
+            "result.html": [
+                {
+                    "from": "is-boatColor3\">3</td>",
+                    "to": "is-boatColor3\"></td>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "result-every-payout-row-filled": {
+        "description": "同着のときに使う払戻の行。フィクスチャに同着のページが無いので、空の行をすべて埋めて作る",
+        "base": "result",
+        "rewrites": {
+            "result.html": [
+                {
+                    "pattern": "<td>&nbsp;\\s*</td>\\s*<td><span class=\"is-payout1\">&nbsp;</span></td>",
+                    "to": "<td><div><div><span>9</span></div></div></td><td><span class=\"is-payout1\">&yen;100</span></td>",
+                    "count": 8
+                }
+            ]
+        }
+    },
+    "result-negative-payout": {
+        "description": "負の払戻金。読まない",
+        "base": "result",
+        "rewrites": {
+            "result.html": [
+                {
+                    "from": "&yen;690</span>",
+                    "to": "&yen;-690</span>",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    "result-shifted": {
+        "description": "セクションのずれ。フィクスチャに無いので、見出しの前に `ul/li` を持つ `div` を1つ挟んで作る",
+        "base": "result-void-payout",
+        "rewrites": {
+            "result-void-payout.html": [
+                {
+                    "from": "<div class=\"title16__add2020\">",
+                    "to": "<div class=\"tab4\"><ul><li>お知らせ</li></ul></div><div class=\"title16__add2020\">",
+                    "count": 1
+                }
+            ]
+        }
+    }
+}

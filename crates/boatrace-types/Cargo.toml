@@ -1,0 +1,21 @@
+[package]
+name = "boatrace-types"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "競艇（ボートレース）のデータで使う enum と型（場・級別・着順・決まり手・オッズなど）"
+readme = "README.md"
+keywords = ["boatrace", "kyotei"]
+categories = ["data-structures"]
+# テスト（サイトのページの写しや PHP 版の期待出力）は crates.io には出さない
+exclude = ["tests/"]
+
+[lints]
+workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+serde_json = "1.0.157"

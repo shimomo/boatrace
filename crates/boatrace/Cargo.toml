@@ -1,0 +1,39 @@
+[package]
+name = "boatrace"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "競艇（ボートレース）のデータ取得ライブラリ。公式サイトとボートキャストのスクレイパをまとめて使う"
+readme = "README.md"
+keywords = ["boatrace", "kyotei", "scraper", "boatcast"]
+categories = ["web-programming", "parser-implementations"]
+
+[lints]
+workspace = true
+
+[features]
+default = ["scraper", "boatcast"]
+# 公式サイト（boatrace.jp）
+scraper = ["dep:boatrace-scraper"]
+# ボートキャスト（race.boatcast.jp）
+boatcast = ["dep:boatrace-scraper-boatcast"]
+
+[dependencies]
+boatrace-http.workspace = true
+boatrace-scraper = { workspace = true, optional = true }
+boatrace-scraper-boatcast = { workspace = true, optional = true }
+boatrace-text.workspace = true
+boatrace-types.workspace = true
+
+[dev-dependencies]
+tokio = { version = "1.54.2", features = ["macros", "rt"] }
+
+# README の例は、両方のサイトを使う
+[[example]]
+name = "readme"
+required-features = ["scraper", "boatcast"]
+
+[package.metadata.docs.rs]
+all-features = true

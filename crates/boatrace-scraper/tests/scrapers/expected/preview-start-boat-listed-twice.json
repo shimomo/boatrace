@@ -1,0 +1,136 @@
+{
+    "scraper": "preview",
+    "date": "2026-08-01",
+    "stadium_number": 22,
+    "race_number": 1,
+    "fixtures": [
+        "preview.html"
+    ],
+    "rewrites": {
+        "preview.html": [
+            {
+                "from": "is-type2\">2</span>",
+                "to": "is-type2\">1</span>",
+                "count": 1
+            }
+        ]
+    },
+    "expected": {
+        "date": "2026-08-01",
+        "stadium_number": 22,
+        "race_number": 1,
+        "wind_speed_source": "3m",
+        "wind_speed": 3,
+        "wind_direction_number_source": "南南東",
+        "wind_direction_number": 8,
+        "wave_height_source": "3cm",
+        "wave_height": 3,
+        "weather_number_source": "晴",
+        "weather_number": 1,
+        "air_temperature_source": "33.0℃",
+        "air_temperature": 33.0,
+        "water_temperature_source": "29.0℃",
+        "water_temperature": 29.0,
+        "weather_as_of_source": "18:08現在",
+        "weather_as_of_race_number": null,
+        "weather_as_of_time": "18:08",
+        "racers": {
+            "1": {
+                "entry_number": 1,
+                "course_number": 1,
+                "start_timing_source": ".12",
+                "start_timing": 0.12,
+                "weight_source": "52.0kg",
+                "weight": 52.0,
+                "weight_adjustment_source": "0.0",
+                "weight_adjustment": 0.0,
+                "exhibition_time_source": "6.94",
+                "exhibition_time": 6.94,
+                "tilt_adjustment_source": "-0.5",
+                "tilt_adjustment": -0.5,
+                "propeller": null,
+                "parts": []
+            },
+            "2": {
+                "entry_number": 2,
+                "course_number": null,
+                "start_timing_source": null,
+                "start_timing": null,
+                "weight_source": "52.0kg",
+                "weight": 52.0,
+                "weight_adjustment_source": "0.0",
+                "weight_adjustment": 0.0,
+                "exhibition_time_source": "6.97",
+                "exhibition_time": 6.97,
+                "tilt_adjustment_source": "0.0",
+                "tilt_adjustment": 0.0,
+                "propeller": null,
+                "parts": []
+            },
+            "3": {
+                "entry_number": 3,
+                "course_number": 3,
+                "start_timing_source": ".11",
+                "start_timing": 0.11,
+                "weight_source": "56.4kg",
+                "weight": 56.4,
+                "weight_adjustment_source": "0.0",
+                "weight_adjustment": 0.0,
+                "exhibition_time_source": "6.98",
+                "exhibition_time": 6.98,
+                "tilt_adjustment_source": "0.0",
+                "tilt_adjustment": 0.0,
+                "propeller": null,
+                "parts": []
+            },
+            "4": {
+                "entry_number": 4,
+                "course_number": 4,
+                "start_timing_source": ".22",
+                "start_timing": 0.22,
+                "weight_source": "54.4kg",
+                "weight": 54.4,
+                "weight_adjustment_source": "0.0",
+                "weight_adjustment": 0.0,
+                "exhibition_time_source": "6.99",
+                "exhibition_time": 6.99,
+                "tilt_adjustment_source": "-0.5",
+                "tilt_adjustment": -0.5,
+                "propeller": null,
+                "parts": []
+            },
+            "5": {
+                "entry_number": 5,
+                "course_number": 5,
+                "start_timing_source": ".01",
+                "start_timing": 0.01,
+                "weight_source": "52.7kg",
+                "weight": 52.7,
+                "weight_adjustment_source": "0.0",
+                "weight_adjustment": 0.0,
+                "exhibition_time_source": "6.94",
+                "exhibition_time": 6.94,
+                "tilt_adjustment_source": "0.0",
+                "tilt_adjustment": 0.0,
+                "propeller": null,
+                "parts": []
+            },
+            "6": {
+                "entry_number": 6,
+                "course_number": 6,
+                "start_timing_source": "F.06",
+                "start_timing": -0.06,
+                "weight_source": "52.5kg",
+                "weight": 52.5,
+                "weight_adjustment_source": "0.0",
+                "weight_adjustment": 0.0,
+                "exhibition_time_source": "6.89",
+                "exhibition_time": 6.89,
+                "tilt_adjustment_source": "0.5",
+                "tilt_adjustment": 0.5,
+                "propeller": null,
+                "parts": []
+            }
+        }
+    }
+}

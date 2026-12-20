@@ -1,0 +1,15 @@
+# release-plz（https://release-plz.dev）の設定。
+#
+# main に入ったコミットから、版の上げ方と各 crate の CHANGELOG.md を書いたリリースの PR を作り、その PR が
+# マージされたら crates.io へ公開して、タグ（`<crate>-v<版>`）と GitHub のリリースを作る。既定のままの項目は書かない。
+
+# 傘の crate の CHANGELOG には、まとめている crate を変えたコミットも載せる
+[[package]]
+name = "boatrace"
+changelog_include = [
+    "boatrace-http",
+    "boatrace-scraper",
+    "boatrace-scraper-boatcast",
+    "boatrace-text",
+    "boatrace-types",
+]

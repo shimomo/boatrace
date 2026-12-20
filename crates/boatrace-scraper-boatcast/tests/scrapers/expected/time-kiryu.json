@@ -1,0 +1,72 @@
+{
+    "scraper": "time",
+    "date": "2026-08-05",
+    "stadium_number": 1,
+    "race_number": 1,
+    "on_sale_only": false,
+    "responses": [
+        {
+            "fixture": "oriten-kiryu.txt",
+            "status": 200,
+            "headers": {}
+        }
+    ],
+    "requests": [
+        "https://race.boatcast.jp/txt/01/bc_oriten_20260805_01_01.txt"
+    ],
+    "expected": {
+        "date": "2026-08-05",
+        "stadium_number": 1,
+        "race_number": 1,
+        "racers": {
+            "1": {
+                "entry_number": 1,
+                "name": "柴田 愛梨",
+                "lap_time": null,
+                "half_lap_time": 18.5,
+                "turn_time": 4.3,
+                "straight_time": 7.43
+            },
+            "2": {
+                "entry_number": 2,
+                "name": "仁科 さやか",
+                "lap_time": null,
+                "half_lap_time": 18.62,
+                "turn_time": 4.89,
+                "straight_time": 7.45
+            },
+            "3": {
+                "entry_number": 3,
+                "name": "橋谷田 佳織",
+                "lap_time": null,
+                "half_lap_time": 18.82,
+                "turn_time": 5.05,
+                "straight_time": 7.61
+            },
+            "4": {
+                "entry_number": 4,
+                "name": "来田 衣織",
+                "lap_time": null,
+                "half_lap_time": 18.51,
+                "turn_time": 4.63,
+                "straight_time": 7.46
+            },
+            "5": {
+                "entry_number": 5,
+                "name": "古賀 千晶",
+                "lap_time": null,
+                "half_lap_time": 19.44,
+                "turn_time": 4.52,
+                "straight_time": 7.55
+            },
+            "6": {
+                "entry_number": 6,
+                "name": "島倉 都",
+                "lap_time": null,
+                "half_lap_time": 18.61,
+                "turn_time": 4.66,
+                "straight_time": 7.48
+            }
+        }
+    }
+}

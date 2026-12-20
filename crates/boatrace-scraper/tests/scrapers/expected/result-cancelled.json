@@ -1,0 +1,107 @@
+{
+    "scraper": "result",
+    "date": "2026-09-22",
+    "stadium_number": 9,
+    "race_number": 9,
+    "fixtures": [
+        "result-cancelled.html"
+    ],
+    "expected": {
+        "date": "2026-09-22",
+        "stadium_number": 9,
+        "race_number": 9,
+        "wind_speed_source": null,
+        "wind_speed": null,
+        "wind_direction_number_source": null,
+        "wind_direction_number": null,
+        "wave_height_source": null,
+        "wave_height": null,
+        "weather_number_source": null,
+        "weather_number": null,
+        "air_temperature_source": null,
+        "air_temperature": null,
+        "water_temperature_source": null,
+        "water_temperature": null,
+        "technique_number_source": null,
+        "technique_number": null,
+        "remarks": null,
+        "racers": {
+            "1": {
+                "entry_number": 1,
+                "course_number": null,
+                "start_timing_source": null,
+                "start_timing": null,
+                "place_number_source": null,
+                "place_number": null,
+                "number_source": null,
+                "number": null,
+                "name": null
+            },
+            "2": {
+                "entry_number": 2,
+                "course_number": null,
+                "start_timing_source": null,
+                "start_timing": null,
+                "place_number_source": null,
+                "place_number": null,
+                "number_source": null,
+                "number": null,
+                "name": null
+            },
+            "3": {
+                "entry_number": 3,
+                "course_number": null,
+                "start_timing_source": null,
+                "start_timing": null,
+                "place_number_source": null,
+                "place_number": null,
+                "number_source": null,
+                "number": null,
+                "name": null
+            },
+            "4": {
+                "entry_number": 4,
+                "course_number": null,
+                "start_timing_source": null,
+                "start_timing": null,
+                "place_number_source": null,
+                "place_number": null,
+                "number_source": null,
+                "number": null,
+                "name": null
+            },
+            "5": {
+                "entry_number": 5,
+                "course_number": null,
+                "start_timing_source": null,
+                "start_timing": null,
+                "place_number_source": null,
+                "place_number": null,
+                "number_source": null,
+                "number": null,
+                "name": null
+            },
+            "6": {
+                "entry_number": 6,
+                "course_number": null,
+                "start_timing_source": null,
+                "start_timing": null,
+                "place_number_source": null,
+                "place_number": null,
+                "number_source": null,
+                "number": null,
+                "name": null
+            }
+        },
+        "payouts": {
+            "trifecta": [],
+            "trio": [],
+            "exacta": [],
+            "quinella": [],
+            "quinella_place": [],
+            "win": [],
+            "place": []
+        },
+        "refunds": []
+    }
+}

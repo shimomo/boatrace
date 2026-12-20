@@ -1,0 +1,26 @@
+[package]
+name = "boatrace-http"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "競艇（ボートレース）のサイトを取得する HTTP の層（ブラウザらしいヘッダ・間隔・取り直し・観測の口）"
+readme = "README.md"
+keywords = ["boatrace", "kyotei", "http"]
+categories = ["web-programming::http-client"]
+
+[lints]
+workspace = true
+
+[dependencies]
+bytes = "1.12.2"
+fastrand = "2.5.0"
+http = "1.6.0"
+jiff = { version = "1.1.1", default-features = false, features = ["std"] }
+reqwest = { version = "0.13.5", default-features = false, features = ["gzip", "http2", "rustls"] }
+tokio = { version = "1.54.2", features = ["sync", "time"] }
+
+[dev-dependencies]
+rustls = { version = "0.23.49", default-features = false, features = ["std"] }
+tokio = { version = "1.54.2", features = ["macros", "rt", "test-util"] }

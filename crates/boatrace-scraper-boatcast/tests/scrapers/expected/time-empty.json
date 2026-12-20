@@ -1,0 +1,72 @@
+{
+    "scraper": "time",
+    "date": "2026-08-05",
+    "stadium_number": 21,
+    "race_number": 1,
+    "on_sale_only": false,
+    "responses": [
+        {
+            "fixture": null,
+            "status": 200,
+            "headers": {}
+        }
+    ],
+    "requests": [
+        "https://race.boatcast.jp/txt/21/bc_oriten_20260805_21_01.txt"
+    ],
+    "expected": {
+        "date": "2026-08-05",
+        "stadium_number": 21,
+        "race_number": 1,
+        "racers": {
+            "1": {
+                "entry_number": 1,
+                "name": null,
+                "lap_time": null,
+                "half_lap_time": null,
+                "turn_time": null,
+                "straight_time": null
+            },
+            "2": {
+                "entry_number": 2,
+                "name": null,
+                "lap_time": null,
+                "half_lap_time": null,
+                "turn_time": null,
+                "straight_time": null
+            },
+            "3": {
+                "entry_number": 3,
+                "name": null,
+                "lap_time": null,
+                "half_lap_time": null,
+                "turn_time": null,
+                "straight_time": null
+            },
+            "4": {
+                "entry_number": 4,
+                "name": null,
+                "lap_time": null,
+                "half_lap_time": null,
+                "turn_time": null,
+                "straight_time": null
+            },
+            "5": {
+                "entry_number": 5,
+                "name": null,
+                "lap_time": null,
+                "half_lap_time": null,
+                "turn_time": null,
+                "straight_time": null
+            },
+            "6": {
+                "entry_number": 6,
+                "name": null,
+                "lap_time": null,
+                "half_lap_time": null,
+                "turn_time": null,
+                "straight_time": null
+            }
+        }
+    }
+}

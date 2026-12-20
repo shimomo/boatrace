@@ -1,0 +1,16 @@
+version: 2
+updates:
+  # ワークフローの action（コミットの SHA で固定し、版をコメントに書いてある）
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Tokyo"
+    # 件名は Conventional Commits の形で、スコープは付けない（`chore: bump …`）
+    commit-message:
+      prefix: "chore"
+      prefix-development: "chore"
+    labels: ["dependencies", "github-actions"]
+    open-pull-requests-limit: 10

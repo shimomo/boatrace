@@ -1,0 +1,72 @@
+{
+    "scraper": "time",
+    "date": "2026-08-05",
+    "stadium_number": 12,
+    "race_number": 1,
+    "on_sale_only": false,
+    "responses": [
+        {
+            "fixture": "oriten-suminoe.txt",
+            "status": 200,
+            "headers": {}
+        }
+    ],
+    "requests": [
+        "https://race.boatcast.jp/txt/12/bc_oriten_20260805_12_01.txt"
+    ],
+    "expected": {
+        "date": "2026-08-05",
+        "stadium_number": 12,
+        "race_number": 1,
+        "racers": {
+            "1": {
+                "entry_number": 1,
+                "name": "佐藤 大騎",
+                "lap_time": 37.48,
+                "half_lap_time": null,
+                "turn_time": 11.49,
+                "straight_time": null
+            },
+            "2": {
+                "entry_number": 2,
+                "name": "小倉 康典",
+                "lap_time": 38.02,
+                "half_lap_time": null,
+                "turn_time": 11.87,
+                "straight_time": null
+            },
+            "3": {
+                "entry_number": 3,
+                "name": "田代 達也",
+                "lap_time": 37.92,
+                "half_lap_time": null,
+                "turn_time": 11.34,
+                "straight_time": null
+            },
+            "4": {
+                "entry_number": 4,
+                "name": "品川 賢次",
+                "lap_time": 38.24,
+                "half_lap_time": null,
+                "turn_time": 12.07,
+                "straight_time": null
+            },
+            "5": {
+                "entry_number": 5,
+                "name": "岩田 凌",
+                "lap_time": 38.03,
+                "half_lap_time": null,
+                "turn_time": 11.79,
+                "straight_time": null
+            },
+            "6": {
+                "entry_number": 6,
+                "name": "常盤 海心",
+                "lap_time": 38.09,
+                "half_lap_time": null,
+                "turn_time": 11.64,
+                "straight_time": null
+            }
+        }
+    }
+}

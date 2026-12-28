@@ -8,11 +8,12 @@
 use http::{HeaderMap, HeaderName, HeaderValue};
 use jiff::civil::Date;
 
-/// Chrome のメジャーを外挿する起点（この日のメジャー）。
-const ANCHOR_MAJOR: u32 = 151;
-const ANCHOR_DATE: Date = jiff::civil::date(2026, 7, 28);
-/// Chrome のメジャーが上がる間隔（日）。
-const RELEASE_INTERVAL_DAYS: i64 = 28;
+/// Chrome のメジャーを外挿する起点（この日に安定版になるメジャー）。
+const ANCHOR_MAJOR: u32 = 160;
+const ANCHOR_DATE: Date = jiff::civil::date(2027, 1, 5);
+/// Chrome のメジャーが上がる間隔（日）。153（2026-09-08）から、4週間ごとが2週間ごとになった。年末は間が空くが、
+/// 多めに名乗る側へずれるだけなので、数えない。
+const RELEASE_INTERVAL_DAYS: i64 = 14;
 /// 外挿したメジャーより、いくつ先を名乗るか。
 const LEAD_MAJORS: u32 = 2;
 
@@ -88,32 +89,47 @@ mod tests {
 
     use super::{chrome_major_version, headers};
 
-    // 期待値は PHP 版の `BrowserDispatcherTest` と同じ
+    // 起点と間隔は PHP 版の `BrowserDispatcher` と違う（あちらは 151・2026-07-28・28日）
 
     #[test]
-    fn chrome_major_version_steps_up_every_28_days() {
-        assert_eq!(chrome_major_version(date(2026, 7, 28)), 153);
-        assert_eq!(chrome_major_version(date(2026, 8, 24)), 153);
-        assert_eq!(chrome_major_version(date(2026, 8, 25)), 154);
-        assert_eq!(chrome_major_version(date(2027, 8, 7)), 166);
+    fn chrome_major_version_steps_up_every_14_days() {
+        assert_eq!(chrome_major_version(date(2027, 1, 5)), 162);
+        assert_eq!(chrome_major_version(date(2027, 1, 18)), 162);
+        assert_eq!(chrome_major_version(date(2027, 1, 19)), 163);
+        assert_eq!(chrome_major_version(date(2027, 8, 7)), 177);
+    }
+
+    /// Chrome のリリース日程（2026-12-29 に見たもの）の安定版より、2つ先を名乗る
+    #[test]
+    fn chrome_major_version_leads_the_scheduled_stable() {
+        for (stable_date, stable_major) in [
+            (date(2027, 1, 5), 160),
+            (date(2027, 1, 19), 161),
+            (date(2027, 3, 30), 166),
+            (date(2027, 6, 8), 171),
+            (date(2027, 8, 17), 176),
+        ] {
+            assert_eq!(chrome_major_version(stable_date), stable_major + 2);
+        }
     }
 
     #[test]
     fn chrome_major_version_does_not_go_below_the_anchor() {
-        assert_eq!(chrome_major_version(date(2020, 1, 1)), 153);
+        assert_eq!(chrome_major_version(date(2020, 1, 1)), 162);
+        assert_eq!(chrome_major_version(date(2027, 1, 4)), 162);
     }
 
     #[test]
     fn headers_name_the_chrome_of_the_day() {
-        let headers = headers(date(2026, 8, 25));
+        let headers = headers(date(2027, 1, 19));
         assert_eq!(
             headers["user-agent"],
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 \
-             (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+             (KHTML, like Gecko) Chrome/163.0.0.0 Safari/537.36"
         );
         assert_eq!(
             headers["sec-ch-ua"],
-            r#""Google Chrome";v="154", "Chromium";v="154", "Not)A;Brand";v="24""#
+            r#""Google Chrome";v="163", "Chromium";v="163", "Not)A;Brand";v="24""#
         );
     }
 

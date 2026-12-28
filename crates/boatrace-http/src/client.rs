@@ -372,7 +372,7 @@ mod tests {
             request.headers()["user-agent"]
                 .to_str()
                 .unwrap()
-                .contains("Chrome/166.0.0.0")
+                .contains("Chrome/177.0.0.0")
         );
         assert_eq!(
             request.headers()["accept-language"],

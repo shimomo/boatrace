@@ -80,7 +80,7 @@ checksum = "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
 
 [[package]]
 name = "boatrace"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "boatrace-http",
  "boatrace-scraper",
@@ -92,7 +92,7 @@ dependencies = [
 
 [[package]]
 name = "boatrace-http"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "bytes",
  "fastrand",
@@ -105,7 +105,7 @@ dependencies = [
 
 [[package]]
 name = "boatrace-scraper"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "boatrace-http",
  "boatrace-text",
@@ -124,7 +124,7 @@ dependencies = [
 
 [[package]]
 name = "boatrace-scraper-boatcast"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "boatrace-http",
  "boatrace-text",

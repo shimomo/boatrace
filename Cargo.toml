@@ -10,9 +10,9 @@ repository = "https://github.com/shimomo/boatrace"
 
 # workspace の中の crate。公開するには版も要る（release-plz が上げる）
 [workspace.dependencies]
-boatrace-http = { path = "crates/boatrace-http", version = "0.1.0" }
-boatrace-scraper = { path = "crates/boatrace-scraper", version = "0.1.0" }
-boatrace-scraper-boatcast = { path = "crates/boatrace-scraper-boatcast", version = "0.1.0" }
+boatrace-http = { path = "crates/boatrace-http", version = "0.1.1" }
+boatrace-scraper = { path = "crates/boatrace-scraper", version = "0.1.1" }
+boatrace-scraper-boatcast = { path = "crates/boatrace-scraper-boatcast", version = "0.1.1" }
 boatrace-text = { path = "crates/boatrace-text", version = "0.1.0" }
 boatrace-types = { path = "crates/boatrace-types", version = "0.1.0" }
 
